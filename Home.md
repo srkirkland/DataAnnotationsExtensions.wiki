@@ -14,3 +14,4 @@ Currently implemented validation attributes
 * Url
 * CreditCard
 * EqualTo
+* FileExtensions (Makes the element require a certain file extension)

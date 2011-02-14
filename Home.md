@@ -13,3 +13,4 @@ Currently implemented validation attributes
 * Email
 * Url
 * CreditCard
+* EqualTo

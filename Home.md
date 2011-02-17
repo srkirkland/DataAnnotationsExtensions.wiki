@@ -16,7 +16,8 @@ Currently implemented validation attributes
 * EqualTo
 * FileExtensions (Makes the element require a certain file extension)
 * Date
-* Digits
 * Numeric
 * Min
 * Max
+* Digits
+* Integer (like digits, but allows a leading negative sign)

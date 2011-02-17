@@ -15,3 +15,8 @@ Currently implemented validation attributes
 * CreditCard
 * EqualTo
 * FileExtensions (Makes the element require a certain file extension)
+* Date
+* Digits
+* Numeric
+* Min
+* Max

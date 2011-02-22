@@ -1,10 +1,10 @@
 ### About DataAnnotationsExtensions
 
-Validation extensions for DataAnnotations.  This project intends to provide common validation attributes (email, url, min/max, etc) which extend ASP.NET DataAnnotations.  
+This project provides common validation attributes (full available below) which extend the built-in ASP.NET DataAnnotations (Required, Range, RegularExpression and StringLength).
 
-The core library will provide server-side validation attributes that can be used in any .NET 4.0 project (no Mvc dependency).  There will also be an easily pluggable client-side validation library which can be used in ASP.NET MVC 3 projects.
+The core library provides server-side validation attributes that can be used in any .NET 4.0 project (no MVC dependency). There is also an easily pluggable client-side validation library which can be used in ASP.NET MVC 3 projects using unobtrusive jquery validation (only MVC3 included javascript files are required).
 
-All validation attributes will be covered with unit tests and will also have a dedicated controller in the included sample website.
+All validation attributes are covered with unit tests and also have a dedicated controller in the included sample website. You can view live demos of every validator on the official website [[http://dataannotationsextensions.org/]]
 
 ### Development Status
 

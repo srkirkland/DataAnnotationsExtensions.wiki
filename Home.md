@@ -21,3 +21,7 @@ Currently implemented validation attributes
 * Max
 * Digits
 * Integer (like digits, but allows a leading negative sign)
+
+### Version History
+
+[[Version History]]

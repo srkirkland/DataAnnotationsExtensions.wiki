@@ -1,5 +1,8 @@
 ## Version History
 
+## 0.4.0.0
+[Issue #3] Use of the [Display] attribute to overwrite property names now supported server and client side on the EqualTo attribute.
+
 ## 0.3.0.0
 Server-side parsing of Dates and Numbers now use CurrentCulture.
 

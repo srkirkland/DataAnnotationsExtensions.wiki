@@ -1,5 +1,8 @@
 ## Version History
 
+## 0.5.0.0
+[Issue #4] Fixed the NuGet package to adapt to a change in the WebActivator API.
+
 ## 0.4.0.0
 [Issue #3] Use of the [Display] attribute to overwrite property names now supported server and client side on the EqualTo attribute.
 

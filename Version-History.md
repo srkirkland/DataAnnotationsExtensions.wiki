@@ -1,5 +1,10 @@
 ## Version History
 
+## 0.6.0.0 (planned)
+[Issue #7] Changed server-side DigitsAttribute to support long sequences of digits
+[Issue #6] Numeric client validator will be changed to use regex so it doesn't conflict with MVC's number client validator
+Moving to implicit license acceptance
+
 ## 0.5.0.0
 [Issue #4] Fixed the NuGet package to adapt to a change in the WebActivator API.
 

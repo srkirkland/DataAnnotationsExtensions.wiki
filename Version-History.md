@@ -1,6 +1,6 @@
 ## Version History
 
-## 0.6.0.0 (planned)
+## 0.6.0.0
 [Issue #7] Changed server-side DigitsAttribute to support long sequences of digits
 
 [Issue #6] Numeric client validator will be changed to use regex so it doesn't conflict with MVC's number client validator

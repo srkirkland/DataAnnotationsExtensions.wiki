@@ -5,6 +5,8 @@
 
 [Issue #6] Numeric client validator will be changed to use regex so it doesn't conflict with MVC's number client validator
 
+[Issue #5] Credit Card validation attribute improved to not accept a series of dashes (jquery validation would still pass)
+
 Moving to implicit license acceptance
 
 ## 0.5.0.0

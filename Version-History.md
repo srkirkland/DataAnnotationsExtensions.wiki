@@ -1,5 +1,8 @@
 ## Version History
 
+# vNext (in development)
+[Pull Request #9] Added Cuit validator for validating Argentinian CUIT (Código Unico de Identificacion Tributaria) codes.
+
 ## 0.6.0.0
 [Issue #7] Changed server-side DigitsAttribute to support long sequences of digits
 

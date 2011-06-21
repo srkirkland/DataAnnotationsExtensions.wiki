@@ -13,9 +13,11 @@ Currently implemented validation attributes
 * Email
 * Url
 * CreditCard
+* Cuit
 * EqualTo
 * FileExtensions (Makes the element require a certain file extension)
 * Date
+* Year [Coming in the next release]
 * Numeric
 * Min
 * Max

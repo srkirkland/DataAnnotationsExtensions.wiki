@@ -1,11 +1,14 @@
 ## Version History
 
-# vNext (in development)
+## 1.0.0.0
+
 [Pull Request #9] Added Cuit validator for validating Argentinian CUIT (Código Unico de Identificacion Tributaria) codes.
 
 [Pull Request #8] Added overload to the Url attribute so you can specify if the protocol is required.
 
 [Issue #11] Added validator for 4 digit year (ex: 2011, 1999).
+
+Assembly now strong-signed
 
 ## 0.6.0.0
 [Issue #7] Changed server-side DigitsAttribute to support long sequences of digits

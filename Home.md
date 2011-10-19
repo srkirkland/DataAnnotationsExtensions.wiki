@@ -6,23 +6,9 @@ The core library provides server-side validation attributes that can be used in 
 
 All validation attributes are covered with unit tests and also have a dedicated controller in the included sample website. You can view live demos of every validator on the official website [[http://dataannotationsextensions.org/]]
 
-### Development Status
+### Roadmap
 
-Currently implemented validation attributes
-
-* Email
-* Url
-* CreditCard
-* Cuit
-* EqualTo
-* FileExtensions (Makes the element require a certain file extension)
-* Date
-* Year [Coming in the next release]
-* Numeric
-* Min
-* Max
-* Digits
-* Integer (like digits, but allows a leading negative sign)
+[[Roadmap]]
 
 ### Version History
 

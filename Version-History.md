@@ -1,6 +1,6 @@
 ## Version History
 
-## 1.0.0.0
+## 1.0.0.0.
 
 [Pull Request #9] Added Cuit validator for validating Argentinian CUIT (Código Unico de Identificacion Tributaria) codes.
 

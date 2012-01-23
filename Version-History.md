@@ -1,6 +1,6 @@
 ## Version History
 
-## 1.0.1 (in progress)
+## 1.0.1
 
 [Pull Request #29] Added Uri validation support for the Url validator
 

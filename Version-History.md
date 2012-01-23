@@ -1,5 +1,11 @@
 ## Version History
 
+## 1.0.1 (in progress)
+
+[Pull Request #29] Added Uri validation support for the Url validator
+
+[Issue #22] Url with uppercase characters are now considered valid
+
 ## 1.0.0.0
 
 [Pull Request #9] Added Cuit validator for validating Argentinian CUIT (Código Unico de Identificacion Tributaria) codes.

@@ -1,5 +1,8 @@
 ## Version History
 
+## 1.0.2
+[Issue #31] Enabled spaces in credit card number validation
+
 ## 1.0.1
 
 [Pull Request #29] Added Uri validation support for the Url validator

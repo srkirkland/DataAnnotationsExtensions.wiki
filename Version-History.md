@@ -1,9 +1,10 @@
 ## Version History
 
-## 1.0.2
+## 1.0.2.0
 [Issue #31] Enabled spaces in credit card number validation
+Add Symbol Packages to Symbol Server
 
-## 1.0.1
+## 1.0.1.0
 
 [Pull Request #29] Added Uri validation support for the Url validator
 

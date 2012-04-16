@@ -1,6 +1,11 @@
 ## Version History
 
+## vNext
+
+[Pull Request #37] FileExtension validation now works on posted type HttpPostedFileBase
+
 ## 1.0.2.0
+
 [Issue #31] Enabled spaces in credit card number validation
 Add Symbol Packages to Symbol Server
 

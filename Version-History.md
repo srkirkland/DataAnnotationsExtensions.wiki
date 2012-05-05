@@ -1,8 +1,10 @@
 ## Version History
 
-## vNext
+## 1.1.0.0
 
+[Pull Request #35] More Url options for UrlAttribute. You can now choose UrlOptions.RequireProtocol (default), OptionalProtocol, or DisallowProtocol
 [Pull Request #37] FileExtension validation now works on posted type HttpPostedFileBase
+New Expressions.cs class for common regular expressions (currently just Cuit, but Us/Uk zip code coming)
 
 ## 1.0.2.0
 

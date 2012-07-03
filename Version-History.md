@@ -1,5 +1,8 @@
 ## Version History
 
+## vNext
+[Pull Request #45] Fixes MSTest issue with current ui culture, so tests will now run properly
+
 ## 1.1.0.0
 
 [Pull Request #35] More Url options for UrlAttribute. You can now choose UrlOptions.RequireProtocol (default), OptionalProtocol, or DisallowProtocol

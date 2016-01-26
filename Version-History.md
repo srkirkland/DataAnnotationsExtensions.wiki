@@ -1,7 +1,10 @@
 ## Version History
 
-## vNext
-[Pull Request #45] Fixes MSTest issue with current ui culture, so tests will now run properly
+## coming soon - 5.0.0.0 with support for MVC 5
+
+## 3.0.0.0 (and 1.1.1)
+New package DataAnnotationsExtensions.MVC which will track the MVC major version (so DataAnnotationsExtensions.MVC.3.0.0.0 is for MVC3).
+Fixes some existing minor issues around checking very large integers, validating email addresses and URL Handling 
 
 ## 1.1.0.0
 

@@ -22,10 +22,6 @@ All validation attributes are covered with unit tests and also have a dedicated 
 * UrlAttribute
 * YearAttribute
 
-### Roadmap
-
-[[Roadmap]]
-
 ### Version History
 
 [[Version History]]

@@ -1,6 +1,11 @@
 ## Version History
 
-## coming soon - 5.0.0.0 with support for MVC 5
+## 5.0.0.0 with support for MVC 5
+Version 5.0 now supports MVC5
+Compiled against ASP.NET 4.5 and the newest Data Annotation lib
+Fixed conflicting validators including the Date and Number validators
+Fixed Min/Max validators which actually work now
+Fixed File Extension validator since jquery validation doesn't natively check extensions anymore
 
 ## 3.0.0.0 (and 1.1.1)
 New package DataAnnotationsExtensions.MVC which will track the MVC major version (so DataAnnotationsExtensions.MVC.3.0.0.0 is for MVC3).

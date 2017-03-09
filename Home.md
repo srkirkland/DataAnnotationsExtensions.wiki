@@ -4,7 +4,7 @@ This project provides common validation attributes which extend the built-in ASP
 
 The core library provides server-side validation attributes that can be used in any .NET 4.0 project (no MVC dependency). There is also an easily pluggable client-side validation library which can be used in ASP.NET MVC 3 projects using unobtrusive jquery validation (only MVC3 included javascript files are required).
 
-All validation attributes are covered with unit tests and also have a dedicated controller in the included sample website. You can view live demos of every validator on the official website [[http://dataannotationsextensions.org/]]
+All validation attributes are covered with unit tests and also have a dedicated controller in the included sample website. You can view live demos of every validator on the official website [[https://dataannotationsextensions.apphb.com/]]
 
 ### Currently available validation extensions
 
